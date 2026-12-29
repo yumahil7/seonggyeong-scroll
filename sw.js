@@ -1,5 +1,5 @@
 // 성경스크롤 PWA service worker (generated at build time by scripts/make-sw.mjs)
-const CACHE = "seonggyeong-scroll-12f283388f1d";
+const CACHE = "seonggyeong-scroll-f49a183a5430";
 const PRECACHE = [
   "./",
   "./assets/esm-B-onGhc8.js",
@@ -637,6 +637,7 @@ const PRECACHE = [
   "./assets/web-DVRWIAkL.js",
   "./assets/web-Dm-06Fqm.js",
   "./favicon.svg",
+  "./hymns.backup_20261229_de.json",
   "./hymns.json",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
