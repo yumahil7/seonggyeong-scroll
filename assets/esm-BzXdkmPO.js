@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-CAMUBiGO.js","./index-BmY2tGoS.js","./index-2_dDLjaA.css"])))=>i.map(i=>d[i]);
-import{o as e,r as t}from"./index-BmY2tGoS.js";var n=e(`App`,{web:()=>t(()=>import(`./web-CAMUBiGO.js`).then(e=>new e.AppWeb),__vite__mapDeps([0,1,2]),import.meta.url)});export{n as App};
