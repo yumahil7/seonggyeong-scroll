@@ -1,0 +1,88 @@
+{
+  "id": "study_cat",
+  "title": "고양이와 함께하는 서재",
+  "width": 1290,
+  "height": 2796,
+  "assets": {
+    "baseDay": "base_day.webp",
+    "baseNight": "base_night.webp",
+    "windowMorning": "window_morning.webp",
+    "windowEvening": "window_evening.webp",
+    "windowNight": "window_night.webp",
+    "catSill": "cat_sill.webp",
+    "catSleep": "cat_sleep.webp",
+    "catWalk": "cat_walk.webp",
+    "oliveVase": "olive_vase.webp",
+    "oliveBranches": "olive_branches.webp",
+    "catWalk0": "cat_walk_0.webp",
+    "catWalk1": "cat_walk_1.webp",
+    "catWalk2": "cat_walk_2.webp"
+  },
+  "anchors": {
+    "windowRect": {
+      "x": 0.05426,
+      "y": 0.27897,
+      "w": 0.15504,
+      "h": 0.35265
+    },
+    "candleWick": {
+      "x": 0.883,
+      "y": 0.5767
+    },
+    "catSillSpot": {
+      "x": 0.15,
+      "y": 0.6423,
+      "w": 0.1946
+    },
+    "catSleepSpot": {
+      "x": 0.805,
+      "y": 0.8424,
+      "w": 0.3264
+    },
+    "catWalkStart": {
+      "x": 0.22,
+      "y": 0.6849
+    },
+    "catWalkEnd": {
+      "x": 0.76,
+      "y": 0.8039,
+      "w": 0.2992
+    },
+    "oliveSpot": {
+      "x": 0.365,
+      "y": 0.6423,
+      "w": 0.2132,
+      "neckYFrac": 0.625
+    },
+    "bibleRightPage": {
+      "x": 0.515,
+      "y": 0.7054,
+      "w": 0.265,
+      "h": 0.1025
+    },
+    "safeTopZone": {
+      "yEnd": 0.3
+    },
+    "safeBottomZone": {
+      "yStart": 0.85
+    },
+    "catWalkWaypoints": [
+      {
+        "x": 0.19,
+        "y": 0.6685
+      },
+      {
+        "x": 0.48,
+        "y": 0.6784
+      },
+      {
+        "x": 0.68,
+        "y": 0.7013
+      },
+      {
+        "x": 0.78,
+        "y": 0.7998
+      }
+    ]
+  }
+}

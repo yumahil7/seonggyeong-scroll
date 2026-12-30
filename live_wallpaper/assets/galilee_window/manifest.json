@@ -1,0 +1,36 @@
+{
+  "id": "galilee_window",
+  "title": "갈릴리 호수를 보는 창",
+  "width": 1290,
+  "height": 2796,
+  "assets": {
+    "baseDay": "base_day.webp",
+    "baseNight": "base_night.webp",
+    "boat": "boat.webp"
+  },
+  "anchors": {
+    "candleWick": {
+      "x": 0.205,
+      "y": 0.5603
+    },
+    "waterRect": {
+      "x": 0.095,
+      "y": 0.4898,
+      "w": 0.79,
+      "h": 0.1722
+    },
+    "moonX": 0.44,
+    "boatLane": {
+      "xStart": 0.16,
+      "xEnd": 0.66,
+      "y": 0.5742,
+      "w": 0.175
+    },
+    "bibleRightPage": {
+      "x": 0.315,
+      "y": 0.6931,
+      "w": 0.275,
+      "h": 0.0943
+    }
+  }
+}

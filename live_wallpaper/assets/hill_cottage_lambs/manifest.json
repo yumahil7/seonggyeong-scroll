@@ -1,0 +1,63 @@
+{
+  "id": "hill_cottage_lambs",
+  "title": "어린 양이 있는 언덕 오두막",
+  "width": 1290,
+  "height": 2796,
+  "assets": {
+    "baseDay": "base_day.webp",
+    "baseNight": "base_night.webp",
+    "cottageGlow": "cottage_window_glow.webp",
+    "lambGraze": "lamb_graze.webp",
+    "lambStand": "lamb_stand.webp",
+    "lambSleep": "lamb_sleep.webp"
+  },
+  "anchors": {
+    "candleWick": {
+      "x": 0.125,
+      "y": 0.5808
+    },
+    "cottageWindow": {
+      "x": 0.8232,
+      "y": 0.416,
+      "w": 0.1256,
+      "h": 0.1259
+    },
+    "lambs": [
+      {
+        "x": 0.24,
+        "y": 0.5603,
+        "w": 0.088,
+        "flip": false,
+        "role": "graze"
+      },
+      {
+        "x": 0.37,
+        "y": 0.5496,
+        "w": 0.078,
+        "flip": true,
+        "role": "stand"
+      },
+      {
+        "x": 0.5,
+        "y": 0.5668,
+        "w": 0.084,
+        "flip": false,
+        "role": "sleep"
+      }
+    ],
+    "cloudBand": {
+      "yMin": 0.14,
+      "yMax": 0.34
+    },
+    "grassBand": {
+      "yMin": 0.5701,
+      "yMax": 0.6603
+    },
+    "bibleRightPage": {
+      "x": 0.495,
+      "y": 0.6685,
+      "w": 0.285,
+      "h": 0.1025
+    }
+  }
+}

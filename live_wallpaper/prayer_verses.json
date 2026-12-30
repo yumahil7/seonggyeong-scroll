@@ -1,0 +1,773 @@
+{
+  "translations": {
+    "ko": {
+      "name": "성경전서 개역한글판 (1961)",
+      "short": "개역한글",
+      "license": "Public Domain (1961)",
+      "available": true
+    },
+    "en": {
+      "name": "World English Bible (WEB)",
+      "short": "WEB",
+      "license": "Public Domain (eBible.org)",
+      "available": true
+    },
+    "es": {
+      "name": "Reina-Valera 1909",
+      "short": "RV 1909",
+      "license": "Public Domain (eBible.org)",
+      "available": true
+    },
+    "pt": {
+      "name": "Bíblia Portuguesa Mundial (BPM)",
+      "short": "BPM",
+      "license": "Public Domain (eBible.org)",
+      "available": true
+    },
+    "fr": {
+      "name": "Louis Segond 1910",
+      "short": "LSG 1910",
+      "license": "Public Domain (eBible.org)",
+      "available": true
+    },
+    "de": {
+      "name": "Lutherbibel 1912",
+      "short": "Luther 1912",
+      "license": "Public Domain (eBible.org)",
+      "available": true
+    },
+    "ja": {
+      "name": "フリーダム・バイブル (Japanese Freedom Bible)",
+      "short": "フリーダム訳",
+      "license": "Public Domain (eBible.org)",
+      "available": true
+    }
+  },
+  "defaultTiming": {
+    "holdMs": 2500,
+    "fadeMs": 1500
+  },
+  "sequenceNote": "14 active existing paintings (Jesus, 12 disciples, Mary Magdalene) + 1 pending slot for Mary (mother of Jesus, image: null) ready for an owner-supplied painting.",
+  "items": [
+    {
+      "id": "jesus",
+      "label": "Jesus",
+      "image": "jesus.jpg",
+      "spot": {
+        "b": 39,
+        "c": 10,
+        "v": 27
+      },
+      "verses": {
+        "ko": {
+          "ref": "마태복음 11:28",
+          "text": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "Matthew 11:28",
+          "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Mateo 11:28",
+          "text": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "Mateus 11:28",
+          "text": "“Venham a mim, todos vocês que estão cansados e sobrecarregados, e eu lhes darei descanso.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Matthieu 11:28",
+          "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Matthäus 11:28",
+          "text": "Kommet her zu mir alle, die ihr mühselig und beladen seid; ich will euch erquicken.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "マタイの福音書 11:28",
+          "text": "疲れ果て、重荷を負っている人はみな、私のもとに来なさい。私があなたがたを休ませよう。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "peter",
+      "label": "Peter",
+      "image": "peter.jpg",
+      "spot": {
+        "b": 59,
+        "c": 4,
+        "v": 6
+      },
+      "verses": {
+        "ko": {
+          "ref": "베드로전서 5:7",
+          "text": "너희 염려를 다 주께 맡겨 버리라 이는 저가 너희를 권고하심이니라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "1 Peter 5:7",
+          "text": "casting all your worries on him, because he cares for you.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "1 Pedro 5:7",
+          "text": "Echando toda vuestra solicitud en él, porque él tiene cuidado de vosotros.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "1 Pedro 5:7",
+          "text": "Lancem sobre ele todas as suas preocupações, porque ele cuida de vocês.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "1 Pierre 5:7",
+          "text": "et déchargez-vous sur lui de tous vos soucis, car lui-même prend soin de vous.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "1. Petrus 5:7",
+          "text": "Alle Sorge werfet auf ihn; denn er sorgt für euch.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "ペテロの手紙第一 5:7",
+          "text": "あなたがたの思い煩いをすべて神にゆだねなさい。神があなたがたを心にかけてくださるからです。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "john",
+      "label": "John",
+      "image": "john.jpg",
+      "spot": {
+        "b": 61,
+        "c": 3,
+        "v": 15
+      },
+      "verses": {
+        "ko": {
+          "ref": "요한일서 4:16",
+          "text": "하나님이 우리를 사랑하시는 사랑을 우리가 알고 믿었노니 하나님은 사랑이시라 사랑 안에 거하는 자는 하나님 안에 거하고 하나님도 그 안에 거하시느니라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "1 John 4:16",
+          "text": "We know and have believed the love which God has for us. God is love, and he who remains in love remains in God, and God remains in him.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "1 Juan 4:16",
+          "text": "Y nosotros hemos conocido y creído el amor que Dios tiene para con nosotros. Dios es amor; y el que vive en amor, vive en Dios, y Dios en él.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "1 João 4:16",
+          "text": "E nós conhecemos e cremos no amor que Deus tem por nós. Deus é amor, e aquele que permanece no amor permanece em Deus, e Deus permanece nele.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "1 Jean 4:16",
+          "text": "Et nous, nous avons connu l’amour que Dieu a pour nous, et nous y avons cru. Dieu est amour; et celui qui demeure dans l’amour demeure en Dieu, et Dieu demeure en lui.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "1. Johannes 4:16",
+          "text": "Und wir haben erkannt und geglaubt die Liebe, die Gott zu uns hat. Gott ist die Liebe; und wer in der Liebe bleibt, der bleibt in Gott und Gott in ihm.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "ヨハネの手紙第一 4:16",
+          "text": "私たちは、神が私たちに抱いておられる愛を知り、信じています。神は愛です。愛のうちにとどまる人は神のうちにとどまり、神もその人のうちにとどまります。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "green-robe",
+      "label": "Disciple 3",
+      "image": "green-robe.jpg",
+      "spot": {
+        "b": 49,
+        "c": 3,
+        "v": 5
+      },
+      "verses": {
+        "ko": {
+          "ref": "빌립보서 4:6",
+          "text": "아무 것도 염려하지 말고 오직 모든 일에 기도와 간구로, 너희 구할 것을 감사함으로 하나님께 아뢰라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "Philippians 4:6",
+          "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Filipenses 4:6",
+          "text": "Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "Filipenses 4:6",
+          "text": "Não andem ansiosos por coisa alguma, mas, em tudo, pela oração e súplica com ações de graças, apresentem seus pedidos a Deus.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Philippiens 4:6",
+          "text": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Philipper 4:6",
+          "text": "Sorget nichts! sondern in allen Dingen lasset eure Bitten im Gebet und Flehen mit Danksagung vor Gott kund werden.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "ピリピ人への手紙 4:6",
+          "text": "何も思い煩わず、あらゆる場合に、感謝を込めた祈りと願いによって、あなたがたの求めを神に知らせなさい。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "dark-room",
+      "label": "Disciple 4",
+      "image": "dark-room.jpg",
+      "spot": {
+        "b": 18,
+        "c": 22,
+        "v": 0
+      },
+      "verses": {
+        "ko": {
+          "ref": "시편 23:1",
+          "text": "여호와는 나의 목자시니 내가 부족함이 없으리로다",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "Psalms 23:1",
+          "text": "A Psalm by David. The LORD is my shepherd; I shall lack nothing.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Salmos 23:1",
+          "text": "Salmo de David. JEHOVÁ es mi pastor; nada me faltará.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "Salmos 23:1",
+          "text": "Um Salmo de Davi. O SENHOR é o meu pastor; nada me faltará.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Psaumes 23:1",
+          "text": "Cantique de David. L’Éternel est mon berger: je ne manquerai de rien.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Psalmen 23:1",
+          "text": "Ein Psalm Davids. Der HERR ist mein Hirte; mir wird nichts mangeln.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "詩篇 23:1",
+          "text": "ダビデの詩。 主は私の羊飼い。 私は何も欠けることがない。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "pray-boat",
+      "label": "Disciple 5",
+      "image": "pray-boat.jpg",
+      "spot": {
+        "b": 42,
+        "c": 13,
+        "v": 26
+      },
+      "verses": {
+        "ko": {
+          "ref": "요한복음 14:27",
+          "text": "평안을 너희에게 끼치노니 곧 나의 평안을 너희에게 주노라 내가 너희에게 주는 것은 세상이 주는 것 같지 아니하니라 너희는 마음에 근심도 말고 두려워하지도 말라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "John 14:27",
+          "text": "Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don’t let your heart be troubled, neither let it be fearful.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Juan 14:27",
+          "text": "La paz os dejo, mi paz os doy: no como el mundo [la] da, yo os [la] doy. No se turbe vuestro corazón, ni tenga miedo.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "João 14:27",
+          "text": "Deixo-lhes a paz. A minha paz lhes dou; não a dou como o mundo a dá. Que o coração de vocês não fique perturbado nem tenha medo.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Jean 14:27",
+          "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s’alarme point.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Johannes 14:27",
+          "text": "Den Frieden lasse ich euch, meinen Frieden gebe ich euch. Nicht gebe ich euch, wie die Welt gibt. Euer Herz erschrecke nicht und fürchte sich nicht.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "ヨハネの福音書 14:27",
+          "text": "私はあなたがたに平安を残します。私の平安をあなたがたに与えます。世が与えるように、私は与えるのではありません。心を騒がせてはなりません。恐れてもなりません。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "pray-city",
+      "label": "Disciple 6",
+      "image": "pray-city.jpg",
+      "spot": {
+        "b": 22,
+        "c": 40,
+        "v": 9
+      },
+      "verses": {
+        "ko": {
+          "ref": "이사야 41:10",
+          "text": "두려워 말라 내가 너와 함께 함이니라 놀라지 말라 나는 네 하나님이 됨이니라 내가 너를 굳세게 하리라 참으로 너를 도와 주리라 참으로 나의 의로운 오른손으로 너를 붙들리라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "Isaiah 41:10",
+          "text": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Isaías 41:10",
+          "text": "No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "Isaías 41:10",
+          "text": "Não tenha medo, pois eu estou com você. Não se apavore, pois eu sou o seu Deus. Eu o fortalecerei. Sim, eu o ajudarei. Sim, eu o sustentarei com a destra da minha justiça.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Ésaïe 41:10",
+          "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Jesaja 41:10",
+          "text": "fürchte dich nicht, ich bin mit dir; weiche nicht, denn ich bin dein Gott; ich stärke dich, ich helfe dir auch, ich erhalte dich durch die rechte Hand meiner Gerechtigkeit.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "イザヤ書 41:10",
+          "text": "恐れてはならない。わたしがあなたとともにいるからだ。 うろたえてはならない。わたしがあなたの神だからだ。 わたしはあなたを強くする。 まことに、あなたを助ける。 まことに、わたしの義の右手であなたを支える。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "pray-coast",
+      "label": "Disciple 7",
+      "image": "pray-coast.jpg",
+      "spot": {
+        "b": 51,
+        "c": 4,
+        "v": 16
+      },
+      "verses": {
+        "ko": {
+          "ref": "데살로니가전서 5:17",
+          "text": "쉬지 말고 기도하라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "1 Thessalonians 5:17",
+          "text": "Pray without ceasing.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "1 Tesalonicenses 5:17",
+          "text": "Orad sin cesar.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "1 Tessalonicenses 5:17",
+          "text": "Orem sem cessar.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "1 Thessaloniciens 5:17",
+          "text": "Priez sans cesse.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "1. Thessalonicher 5:17",
+          "text": "betet ohne Unterlaß,",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "テサロニケ人への手紙第一 5:17",
+          "text": "絶えず祈りなさい。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "pray-cream",
+      "label": "Disciple 8",
+      "image": "pray-cream.jpg",
+      "spot": {
+        "b": 18,
+        "c": 45,
+        "v": 9
+      },
+      "verses": {
+        "ko": {
+          "ref": "시편 46:10",
+          "text": "이르시기를 너희는 가만히 있어 내가 하나님 됨을 알찌어다 내가 열방과 세계 중에서 높임을 받으리라 하시도다",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "Psalms 46:10",
+          "text": "“Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.”",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Salmos 46:10",
+          "text": "Estad quietos, y conoced que yo soy Dios: ensalzado he de ser entre las gentes, ensalzado seré en la tierra.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "Salmos 46:10",
+          "text": "“Aquietem-se, e saibam que eu sou Deus. Serei exaltado entre as nações. Serei exaltado na terra.”",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Psaumes 46:10",
+          "text": "C’est lui qui a fait cesser les combats jusqu’au bout de la terre; Il a brisé l’arc, et il a rompu la lance, Il a consumé par le feu les chars de guerre.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Psalmen 46:10",
+          "text": "Seid stille und erkennet, daß ich GOTT bin. Ich will Ehre einlegen unter den Heiden; ich will Ehre einlegen auf Erden.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "詩篇 46:10",
+          "text": "「静まれ。そして、私が神であることを知れ。 私は国々の間で高く上げられる。 地において高く上げられる。」",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "pray-elder",
+      "label": "Disciple 9",
+      "image": "pray-elder.jpg",
+      "spot": {
+        "b": 42,
+        "c": 14,
+        "v": 4
+      },
+      "verses": {
+        "ko": {
+          "ref": "요한복음 15:5",
+          "text": "나는 포도나무요 너희는 가지니 저가 내 안에, 내가 저 안에 있으면 이 사람은 과실을 많이 맺나니 나를 떠나서는 너희가 아무 것도 할 수 없음이라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "John 15:5",
+          "text": "I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Juan 15:5",
+          "text": "Yo soy la vid, vosotros los pámpanos: el que está en mí, y yo en él, éste lleva mucho fruto; porque sin mí nada podéis hacer.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "João 15:5",
+          "text": "Eu sou a videira. Vocês são os ramos. Aquele que permanece em mim, e eu nele, esse dá muito fruto, pois sem mim vocês não podem fazer nada.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Jean 15:5",
+          "text": "Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Johannes 15:5",
+          "text": "Ich bin der Weinstock, ihr seid die Reben. Wer in mir bleibt und ich in ihm, der bringt viele Frucht, denn ohne mich könnt ihr nichts tun.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "ヨハネの福音書 15:5",
+          "text": "私はぶどうの木、あなたがたは枝です。私のうちにとどまり、私もその人のうちにとどまるなら、その人は多くの実を結びます。私から離れては、あなたがたは何もできないからです。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "pray-ochre",
+      "label": "Disciple 10",
+      "image": "pray-ochre.jpg",
+      "spot": {
+        "b": 39,
+        "c": 17,
+        "v": 19
+      },
+      "verses": {
+        "ko": {
+          "ref": "마태복음 18:20",
+          "text": "두 세 사람이 내 이름으로 모인 곳에는 나도 그들 중에 있느니라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "Matthew 18:20",
+          "text": "For where two or three are gathered together in my name, there I am in the middle of them.”",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Mateo 18:20",
+          "text": "Porque donde están dos ó tres congregados en mi nombre, allí estoy en medio de ellos.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "Mateus 18:20",
+          "text": "Pois onde dois ou três estiverem reunidos em meu nome, ali estou eu no meio deles.”",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Matthieu 18:20",
+          "text": "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d’eux.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Matthäus 18:20",
+          "text": "Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "マタイの福音書 18:20",
+          "text": "二人または三人が私の名によって集まるところには、私もその真ん中にいるからである。」",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "pray-purple",
+      "label": "Disciple 11",
+      "image": "pray-purple.jpg",
+      "spot": {
+        "b": 23,
+        "c": 28,
+        "v": 10
+      },
+      "verses": {
+        "ko": {
+          "ref": "예레미야 29:11",
+          "text": "나 여호와가 말하노라 너희를 향한 나의 생각은 내가 아나니 재앙이 아니라 곧 평안이요 너희 장래에 소망을 주려하는 생각이라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "Jeremiah 29:11",
+          "text": "For I know the thoughts that I think toward you,” says the LORD, “thoughts of peace, and not of evil, to give you hope and a future.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Jeremías 29:11",
+          "text": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "Jeremias 29:11",
+          "text": "Pois eu sei os pensamentos que tenho a respeito de vocês”, diz o SENHOR, “pensamentos de paz, e não de mal, para dar a vocês esperança e um futuro.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Jérémie 29:11",
+          "text": "Car je connais les projets que j’ai formés sur vous, dit l’Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l’espérance.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Jeremia 29:11",
+          "text": "Denn ich weiß wohl, was ich für Gedanken über euch habe, spricht der HERR: Gedanken des Friedens und nicht des Leidens, daß ich euch gebe das Ende, des ihr wartet.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "エレミヤ書 29:11",
+          "text": "わたしがあなたがたのために抱いている計画を、わたしは知っている」と、主は言われる。「それは平和の計画であって、災いの計画ではない。あなたがたに将来と希望を与えるためのものだ。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "pray-scroll",
+      "label": "Disciple 12",
+      "image": "pray-scroll.jpg",
+      "spot": {
+        "b": 58,
+        "c": 4,
+        "v": 15
+      },
+      "verses": {
+        "ko": {
+          "ref": "야고보서 5:16",
+          "text": "이러므로 너희 죄를 서로 고하며 병 낫기를 위하여 서로 기도하라 의인의 간구는 역사하는 힘이 많으니라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "James 5:16",
+          "text": "Confess your sins to one another and pray for one another, that you may be healed. The insistent prayer of a righteous person is powerfully effective.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Santiago 5:16",
+          "text": "Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "Tiago 5:16",
+          "text": "Confessem os seus pecados uns aos outros e orem uns pelos outros, para que sejam curados. A oração insistente de um justo é poderosamente eficaz.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Jacques 5:16",
+          "text": "Confessez donc vos péchés les uns aux autres, et priez les uns pour les autres, afin que vous soyez guéris. La prière fervente du juste a une grande efficace.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Jakobus 5:16",
+          "text": "Bekenne einer dem andern seine Sünden und betet füreinander, daß ihr gesund werdet. Des Gerechten Gebet vermag viel, wenn es ernstlich ist.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "ヤコブの手紙 5:16",
+          "text": "ですから、互いに罪を告白し、互いのために祈りなさい。そうすれば、あなたがたは癒やされます。義人の切なる祈りには、大きな力があります。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "mary",
+      "label": "Mary (Mother)",
+      "image": "mary.jpg",
+      "spot": {
+        "b": 41,
+        "c": 0,
+        "v": 37
+      },
+      "verses": {
+        "ko": {
+          "ref": "누가복음 1:38",
+          "text": "마리아가 가로되 주의 계집 종이오니 말씀대로 내게 이루어지이다 하매 천사가 떠나가니라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "Luke 1:38",
+          "text": "Mary said, “Behold, the servant of the Lord; let it be done to me according to your word.” Then the angel departed from her.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Lucas 1:38",
+          "text": "Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "Lucas 1:38",
+          "text": "Maria disse: “Eis aqui a serva do Senhor; que se cumpra em mim segundo a sua palavra.” Então o anjo retirou-se dela.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Luc 1:38",
+          "text": "Marie dit: Je suis la servante du Seigneur; qu’il me soit fait selon ta parole! Et l’ange la quitta.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Lukas 1:38",
+          "text": "Maria aber sprach: Siehe ich bin des HERRN Magd; mir geschehe, wie du gesagt hast. Und der Engel schied von ihr.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "ルカの福音書 1:38",
+          "text": "マリアは言った。「見よ、私は主のしもべです。あなたの言葉どおり、この身になりますように。」 それから御使いは彼女のもとを去った。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    },
+    {
+      "id": "pray-woman",
+      "label": "Mary Magdalene",
+      "image": "pray-woman.jpg",
+      "spot": {
+        "b": 42,
+        "c": 19,
+        "v": 17
+      },
+      "verses": {
+        "ko": {
+          "ref": "요한복음 20:18",
+          "text": "막달라 마리아가 가서 제자들에게 내가 주를 보았다 하고 또 주께서 자기에게 이렇게 말씀하셨다 이르니라",
+          "excerpt": false
+        },
+        "en": {
+          "ref": "John 20:18",
+          "text": "Mary Magdalene came and told the disciples that she had seen the Lord, and that he had said these things to her.",
+          "excerpt": false
+        },
+        "es": {
+          "ref": "Juan 20:18",
+          "text": "Fué María Magdalena dando las nuevas á los discípulos de que había visto al Señor, y que [él] le había dicho estas cosas.",
+          "excerpt": false
+        },
+        "pt": {
+          "ref": "João 20:18",
+          "text": "Maria Madalena foi e anunciou aos discípulos que tinha visto o Senhor, e que ele lhe tinha dito estas coisas.",
+          "excerpt": false
+        },
+        "fr": {
+          "ref": "Jean 20:18",
+          "text": "Marie de Magdala alla annoncer aux disciples qu’elle avait vu le Seigneur, et qu’il lui avait dit ces choses.",
+          "excerpt": false
+        },
+        "de": {
+          "ref": "Johannes 20:18",
+          "text": "Maria Magdalena kommt und verkündigt den Jüngern: Ich habe den HERRN gesehen, und solches hat er zu mir gesagt.",
+          "excerpt": false
+        },
+        "ja": {
+          "ref": "ヨハネの福音書 20:18",
+          "text": "マグダラのマリアは弟子たちのところへ行き、自分が主を見たこと、また主がこれらのことを彼女に言われたことを告げた。",
+          "excerpt": false
+        }
+      },
+      "status": "active"
+    }
+  ]
+}
