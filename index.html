@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
     <meta name="description" content="7개 언어 성경을 한 절씩 넘겨 읽고 찬송가를 듣는 글로벌 성경 스크롤." />
-    <meta name="theme-color" content="#f7f0df" />
+    <meta name="theme-color" content="#5b1d27" />
     <script>
       (function () {
         var mode = "light";
@@ -17,8 +17,19 @@
         } catch (e) {}
         var dark = mode === "dark" || (mode === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
         document.documentElement.dataset.theme = dark ? "dark" : "light";
-        document.documentElement.style.backgroundColor = dark ? "#211d18" : "#f7f0df";
-        document.querySelector('meta[name="theme-color"]').setAttribute("content", dark ? "#211d18" : "#f7f0df");
+        var leather = { red: "#5b1d27", navy: "#203857", cream: "#583b27", purple: "#452a5d" };
+        var leatherDark = { red: "#3b151e", navy: "#16283f", cream: "#3c281c", purple: "#30203f" };
+        var theme = "red";
+        try {
+          var saved = localStorage.getItem("seonggyeong-theme-color");
+          var icon = localStorage.getItem("seonggyeong-app-icon");
+          var valid = function (v) { return v === "red" || v === "navy" || v === "cream" || v === "purple"; };
+          theme = valid(saved) ? saved : valid(icon) ? icon : "red";
+        } catch (e) {}
+        document.documentElement.dataset.color = theme;
+        var frame = (dark ? leatherDark : leather)[theme];
+        document.documentElement.style.backgroundColor = frame;
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", frame);
       })();
     </script>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
@@ -30,8 +41,8 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="글로벌 성경 스크롤" />
     <title>글로벌 성경 스크롤</title>
-    <script type="module" crossorigin src="./assets/index-C69pg8kr.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DFqZocmG.css">
+    <script type="module" crossorigin src="./assets/index-SUe-WKYD.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-T9Y-3m-c.css">
   </head>
   <body>
     <div id="root"></div>
