@@ -4,7 +4,23 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
     <meta name="description" content="7개 언어 성경을 한 절씩 넘겨 읽고 찬송가를 듣는 글로벌 성경 스크롤." />
-    <meta name="theme-color" content="#2a1014" />
+    <meta name="theme-color" content="#f7f0df" />
+    <script>
+      (function () {
+        var mode = "light";
+        try {
+          mode = localStorage.getItem("seonggyeong-color-mode") || "light";
+          if (!localStorage.getItem("seonggyeong-color-mode")) {
+            var old = JSON.parse(localStorage.getItem("hanjeol-place") || "null");
+            if (old && old.darkChosen === true && old.dark === true) mode = "dark";
+          }
+        } catch (e) {}
+        var dark = mode === "dark" || (mode === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        document.documentElement.style.backgroundColor = dark ? "#211d18" : "#f7f0df";
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", dark ? "#211d18" : "#f7f0df");
+      })();
+    </script>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <!-- PWA / iPhone 홈 화면 -->
     <link rel="manifest" href="./manifest.webmanifest" />
@@ -14,8 +30,8 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="글로벌 성경 스크롤" />
     <title>글로벌 성경 스크롤</title>
-    <script type="module" crossorigin src="./assets/index-B3bNRXRo.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-clK84VVW.css">
+    <script type="module" crossorigin src="./assets/index-CS8wXEBo.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CcE5OMlJ.css">
   </head>
   <body>
     <div id="root"></div>
